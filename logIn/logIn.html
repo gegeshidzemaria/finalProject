@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>შესვლა</title>
+  <link rel="stylesheet" href="./logIn.css">
+  <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <div class="container">
+    <img src="/logo.jpg" alt="logo">
+    <form id="loginForm">
+      <h2>შესვლა</h2>
+
+      <label>
+        <input type="text" id="username" placeholder="Username" value="hopkins">
+      </label>
+      <small class="error" id="usernameError"></small>
+
+      <label>
+        <input type="password" id="password" placeholder="პაროლი" value="William56$hj">
+      </label>
+      <small class="error" id="passwordError"></small>
+
+      <button type="submit">შესვლა</button>
+
+      <p>
+        არ გაქვთ ანგარიში? 
+        <a href="/registration/registrationForm.html">რეგისტრაცია</a>
+      </p>
+    </form>
+  </div>
+
+  <div id="successModal" class="modal">
+    <div class="modal-content">
+      <p>შესვლა წარმატებით დასრულდა!</p>
+      <button id="closeModal">OK</button>
+    </div>
+  </div>
+
+  
+
+  <script src="./logIn.js"></script>
+</body>
+</html>
+
+
+

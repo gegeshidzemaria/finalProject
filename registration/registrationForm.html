@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+  <meta charset="UTF-8">
+  <title>რეგისტრაცია</title>
+  <link rel="stylesheet" href="./registrationForm.css">
+  <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <div class="container">
+    <form id="registerForm">
+      <h2>რეგისტრაცია</h2>
+
+      <label>
+        <input type="text" id="name" placeholder="სახელი და გვარი">
+      </label>
+      <small class="error" id="nameError"></small>
+
+      <label>
+        <input type="email" id="email" placeholder="Email">
+      </label>
+      <small class="error" id="emailError"></small>
+
+      <label>
+        <input type="password" id="password" placeholder="პაროლი">
+      </label>
+      <label style="font-size:14px;">
+        <input type="checkbox" id="showPassword"> პაროლის ჩვენება
+      </label>
+      <small class="error" id="passwordError"></small>
+
+      <label>
+        <input type="password" id="repeatPassword" placeholder="გაიმეორეთ პაროლი">
+      </label>
+      <label style="font-size:14px;">
+        <input type="checkbox" id="showRepeatPassword"> პაროლის ჩვენება
+      </label>
+      <small class="error" id="repeatError"></small>
+
+      <button type="submit">რეგისტრაცია</button>
+
+      <p>
+        უკვე გაქვს ანგარიში?<br><br>
+        <a href="/logIn/logIn.html">შესვლა</a>
+      </p>
+    </form>
+
+    <div class="image-side">
+      <img src="/logoWithoutBackground.png" alt="logo">
+    </div>
+
+
+    <div class="modal" id="successModal">
+      <div class="modal-content">
+        <p>წარმატებით დარეგისტრირდით</p>
+        <button id="closeModal">დახურვა</button>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <script src="./registrationForm.js"></script>
+</body>
+
+</html>

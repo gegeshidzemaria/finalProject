@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adibas Style Store</title>
+  <link rel="stylesheet" href="products.css" />
+  <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+  <div class="topbar">
+    FREE SHIPPING ONLY IN INDIA! 
+  </div>
+
+  <header class="header">
+
+
+    <div class="logo">
+      <a href="products.html">
+        <img src="../logo.jpg" alt="logo" width="70px">
+      </a>
+    </div>
+
+    <ul class="categories" id="categoryNav"></ul>
+
+    <div class="header-right">
+      <input type="text" id="searchInput" placeholder="Search..." class="search"/>
+      <span id="cartIcon">🛒 <span id="cart-count">0</span></span>
+
+      <a href="/profile/profile.html">
+        <button class="filter-btn">Profile</button>
+      </a>
+
+      <button id="openDrawer" class="filter-btn">Filter & Sort</button>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <span class="small-text">We do not have</span>
+    <span class="big-text" id="funnySales">PRODUCTS ON SALE HERE</span>
+  </div>
+
+  <section id="products" class="products"></section>
+  <div id="spinner" class="spinner hidden"></div>
+
+  <div id="drawer" class="drawer">
+    <div class="drawer-content">
+      <h3>Filter & Sort</h3>
+
+      <label>Category</label>
+      <select id="filterSelect"></select>
+
+      <label>Sort</label>
+      <select id="sortSelect">
+        <option value="">None</option>
+        <option value="low">Price Low → High</option>
+        <option value="high">Price High → Low</option>
+      </select>
+
+      <button id="closeDrawer">Close</button>
+    </div>
+  </div>
+
+  <div id="chat" class="chat">
+    <img src="../chatSymbol.png" alt="chat" class="chat-icon" id="chatIcon">
+    <div class="chat-window hidden" id="chatWindow">
+      <p>
+        Thank you for contacting us! <br>
+        We have one support agent (because money doesn’t grow on trees) <br>
+        Don’t expect a reply — just enjoy our website instead!
+      </p>
+      <button id="closeChat">Close</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 Adibas Style Store</p>
+    <h1>The First website of <span> "ნაღდი ადიბასები" </span></h1>
+    <h2>
+      Imaginary sales & fake products<br>
+      <span>100% real sweat and fun!</span>
+    </h2>
+  </footer>
+
+  <script src="products.js"></script>
+
+</body>
+</html>

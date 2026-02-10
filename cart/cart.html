@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cart - Adibas Style Store</title>
+  <link rel="stylesheet" href="products.css" />
+  <link rel="stylesheet" href="cart.css" />
+  <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+
+  <div class="topbar">
+    FREE SHIPPING ONLY IN INDIA! 
+  </div>
+
+
+<header class="header">
+
+  <a href="../products/products.html" class="logo-link">
+    <img src="../logo.jpg" alt="logo" width="70">
+  </a>
+
+  <ul class="categories" id="categoryNav"></ul>
+
+  <div class="header-right">
+    <span id="cartIcon">🛒 <span id="cart-count">0</span></span>
+    <a href="../products/products.html"><button class="filter-btn">Back to Products</button></a>
+    <a href="../profile/profile.html"><button class="filter-btn">Profile</button></a>
+  </div>
+</header>
+
+
+
+  <div class="page-header">
+    <h1>YOUR CART</h1>
+  </div>
+
+  <section id="cart-items" class="cart-items"></section>
+
+  <div class="cart-footer">
+    <div id="empty-cart-msg">Your cart is empty.</div>
+    <div id="total-price-container">
+      <span>Total: $<span id="total-price">0.00</span></span>
+      <button id="checkout-btn">შეკვეთის გაფორმება</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 Adibas Style Store</p>
+    <h1>The First website of <span> "ნაღდი ადიბასები" </span></h1>
+    <h2>
+      Imaginary sales & fake products<br>
+      <span>100% real sweat and fun!</span>
+    </h2>
+  </footer>
+  <script src="cart.js"></script>
+</body>
+</html>

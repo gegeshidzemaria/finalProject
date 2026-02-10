@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile - Adibas Style Store</title>
+  <link rel="stylesheet" href="../products/products.css" />
+  <link rel="stylesheet" href="profile.css" />
+  <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+  <div class="topbar">
+    FREE SHIPPING ONLY IN INDIA!
+  </div>
+
+  <header class="header">
+    <div class="logo">
+      <a href="../products/products.html">
+        <img src="../logo.jpg" alt="logo" width="70px">
+      </a>
+    </div>
+
+    <ul class="categories" id="categoryNav"></ul>
+
+    <div class="header-right">
+      <a href="../products/products.html"><button class="filter-btn">Back to Products</button></a>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <h1>MY PROFILE</h1>
+  </div>
+
+  <section id="profile-info" class="profile-info-container">
+    <div class="profile-logo">
+      <img src="../logo.jpg" alt="Profile Logo" />
+    </div>
+
+    <div class="profile-details">
+      <div class="profile-field">
+        <label>Full Name:</label>
+        <span id="fullName"></span>
+        <input type="text" id="fullNameInput" class="hidden" />
+      </div>
+
+      <div class="profile-field">
+        <label>Email:</label>
+        <span id="email"></span>
+        <input type="email" id="emailInput" class="hidden" />
+      </div>
+
+      <div class="profile-field">
+        <label>Registration Date:</label>
+        <span id="regDate"></span>
+      </div>
+
+      <button id="editBtn">პროფილის რედაქტირება</button>
+      <button id="saveBtn" class="hidden">Save Changes</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Adibas Style Store</p>
+    <h1>The First website of <span> "ნაღდი ადიბასები" </span></h1>
+    <h2>
+      Imaginary sales & fake products<br>
+      <span>100% real sweat and fun!</span>
+    </h2>
+  </footer>
+
+  <script src="profile.js"></script>
+</body>
+</html>
